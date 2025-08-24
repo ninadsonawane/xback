@@ -1,0 +1,61 @@
+# --- OS / Editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Node / Logs ---
+node_modules/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Build outputs ---
+dist/
+build/
+out/
+artifacts/
+release/
+web-ext-artifacts/
+*.map
+
+# --- Caches ---
+.cache/
+.parcel-cache/
+.turbo/
+.eslintcache
+.stylelintcache
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Tests / Coverage ---
+coverage/
+*.lcov
+reports/
+
+# --- Temp files ---
+tmp/
+temp/
+*.tmp
+
+# --- Secrets / Env (keep a sample as .env.example) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.crt
+*.cer
+
+# --- Packed extension artifacts ---
+*.zip
+*.crx
+*.pub
+*.der
